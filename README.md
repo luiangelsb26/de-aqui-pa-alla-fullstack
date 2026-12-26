@@ -45,7 +45,15 @@ Para compilar el frontend:
 npm run build
 ```
 
-Para probar también las Pages Functions en local, usa Wrangler y una base D1 local. La base local se conserva en `.wrangler/` y no comparte datos con producción.
+Para ejecutar frontend, API y D1 localmente:
+
+```bash
+Copy-Item .dev.vars.example .dev.vars
+npm run build
+npm run dev:cloudflare
+```
+
+Edita `.dev.vars` y cambia los valores de ejemplo. Wrangler aplica la migración local desde `migrations/`; la base local se conserva en `.wrangler/` y no comparte datos con producción.
 
 ## Preparar producción en Cloudflare
 
@@ -105,3 +113,4 @@ wrangler.toml                Proyecto Pages, binding D1 y migraciones
 ## Licencia
 
 Uso personal y demostrativo. Ajusta este archivo cuando añadas una licencia o publiques el repositorio en GitHub.
+
