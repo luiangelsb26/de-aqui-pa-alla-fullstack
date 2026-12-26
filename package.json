@@ -6,6 +6,7 @@
     "start": "ng serve",
     "build": "ng build",
     "deploy": "wrangler pages deploy dist/de-aqui-pa-alla/browser --project-name de-aqui-pa-alla",
+    "dev:cloudflare": "wrangler pages dev dist/de-aqui-pa-alla/browser",
     "db:migrate:local": "wrangler d1 migrations apply de-aqui-pa-alla-orders --local",
     "db:migrate:remote": "wrangler d1 migrations apply de-aqui-pa-alla-orders --remote",
     "watch": "ng build --watch --configuration development",
@@ -32,3 +33,4 @@
     "wrangler": "^4.177.0"
   }
 }
+
