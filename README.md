@@ -97,11 +97,11 @@ El responsable del servicio debe revisar periódicamente los pedidos y eliminar 
 functions/api/               API pública y endpoints privados
 migrations/                  Esquema versionado de D1
 src/app/                     Componentes Angular
-public/                      Recursos estáticos y rutas SPA
+public/                      Rutas SPA, favicon y assets propios
+Poster:                    URL pública del despliegue
 wrangler.toml                Proyecto Pages, binding D1 y migraciones
 ```
 
 ## Licencia
 
 Uso personal y demostrativo. Ajusta este archivo cuando añadas una licencia o publiques el repositorio en GitHub.
-
