@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, HostListener } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { HttpClient } from '@angular/common/http';
 import { inject } from '@angular/core';
@@ -37,7 +37,17 @@ export class App {
   status = '';
   statusHref = '';
   saving = false;
+  showBackToTop = false;
   order: OrderDetails = this.emptyOrder();
+
+  @HostListener('window:scroll')
+  onWindowScroll(): void {
+    this.showBackToTop = !this.isAdmin && window.scrollY > 520;
+  }
+
+  scrollToTop(): void {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
 
   private emptyOrder(): OrderDetails {
     return {
@@ -122,3 +132,4 @@ export class App {
     });
   }
 }
+

@@ -7,7 +7,7 @@
       <span class="brand-mark" aria-hidden="true">↗</span><span>De aquí pa’ allá</span>
     </a>
     <nav class="main-nav" aria-label="Navegación principal">
-      <a href="#servicio">El servicio</a><a href="#como">Cómo funciona</a><a href="#proyecto">Proyecto</a>
+      <a href="#servicio">El servicio</a><a href="#como">Cómo funciona</a>
       <a class="button button-small" href="#cotizar">Pedir cotización <span aria-hidden="true">↗</span></a>
     </nav>
   </div>
@@ -18,9 +18,9 @@
     <div class="hero-copy">
       <span class="eyebrow"><span class="live-dot"></span> Repartos locales en bicicleta</span>
       <h1>Tu pedido.<br><em>Va en bici.</em></h1>
-      <p class="hero-lead">Compras y entregas de encargos pequeños, con trato directo y cuidado en cada trayecto.</p>
+      <p class="hero-lead">Compras por encargo, recojos y entregas ligeras. Revisamos la ruta y acordamos tarifa y tiempo contigo antes de salir.</p>
       <div class="hero-actions"><a class="button" href="#cotizar">Cotiza tu pedido <span aria-hidden="true">→</span></a><a class="text-link" href="#como">Mira cómo funciona <span aria-hidden="true">↓</span></a></div>
-      <div class="trust-row"><span class="trust-icon">✓</span><span>Precio y tiempo acordados antes de empezar</span></div>
+      <div class="trust-row"><span class="trust-icon">✓</span><span>Atención directa, de persona a persona</span></div>
     </div>
     <div class="hero-visual">
       <div class="visual-glow"></div>
@@ -29,6 +29,12 @@
       </a>
       <div class="floating-chip"><span class="chip-icon">🚲</span><span><b>Tu ruta, en bici</b><small>Encargos locales y ligeros</small></span></div>
     </div>
+  </section>
+
+  <section class="assurance-strip shell" aria-label="Compromisos del servicio">
+    <article><span class="assurance-number">01</span><div><h2>Ruta revisada</h2><p>Recojo y destino claros con enlaces de Maps.</p></div></article>
+    <article><span class="assurance-number">02</span><div><h2>Tarifa acordada</h2><p>Conoces el costo antes de confirmar el encargo.</p></div></article>
+    <article><span class="assurance-number">03</span><div><h2>Carga adecuada</h2><p>Solo pedidos livianos que puedo llevar en bici.</p></div></article>
   </section>
 
   <section class="launch shell" aria-label="Promoción de lanzamiento">
@@ -59,7 +65,7 @@
   <section class="quote-section shell" id="cotizar">
     <div class="quote-intro"><span class="eyebrow">Solicitud de cotización</span><h2>¿Qué te<br>llevo?</h2><p>Completa estos tres pasos. Al final se abrirá WhatsApp con tu solicitud lista para revisar y enviar.</p>
       <div class="quote-promise"><span class="promise-icon">✓</span><p><b>Primero acordamos; luego hago el encargo.</b><br>El costo del servicio y el dinero de los productos se detallan por separado. No hago compras hasta que aceptes la cotización.</p></div>
-      <div class="quote-contact"><span>¿Prefieres escribir directamente?</span><a href="https://wa.me/51906217754?text=Hola%2C%20quiero%20cotizar%20un%20pedido." target="_blank" rel="noopener noreferrer">Abrir WhatsApp ↗</a></div>
+      <div class="quote-contact"><span>¿Prefieres escribir directamente?</span><a href="https://wa.me/51906217754?text=Hola%2C%20quiero%20cotizar%20un%20pedido." target="_blank" rel="noopener noreferrer">WhatsApp · 906 217 754 ↗</a></div>
     </div>
 
     <form #orderForm class="order-card" novalidate (submit)="submit(orderForm, $event)">
@@ -105,20 +111,11 @@
     <div class="faq-list"><details><summary>¿Cuánto cuesta el servicio?</summary><p>La tarifa depende de la distancia, el tamaño del encargo y el tiempo. Te confirmo el precio y el tiempo antes de salir; pregunta por la promoción de lanzamiento.</p></details><details><summary>¿Qué puedo mandar en bicicleta?</summary><p>Documentos, sobres, paquetes pequeños y compras ligeras que pueda asegurar en la bici. No llevo cargas pesadas o voluminosas, objetos peligrosos ni productos que necesiten refrigeración.</p></details><details><summary>¿En qué zonas haces entregas?</summary><p>La cobertura depende de la distancia y la ruta. Envíame los enlaces de Maps del recojo y entrega para revisar si puedo atenderte.</p></details><details><summary>¿Qué pasa si no encuentro un producto?</summary><p>Te escribo para preguntarte si prefieres otra marca, un reemplazo o quitarlo de la lista. No cambio productos sin consultarte.</p></details><details><summary>¿Cuándo pago?</summary><p>Lo acordamos antes de confirmar el encargo. El pago de los productos y el costo del servicio aparecen separados en la cotización.</p></details></div>
   </section>
 
-  <section class="portfolio-section shell" id="proyecto">
-    <div class="portfolio-intro"><span class="eyebrow">Caso de desarrollo web</span><h2>Un servicio real, construido de punta a punta.</h2><p>Esta página también es un proyecto full stack: recibe solicitudes, las guarda en una base de datos y permite administrarlas desde un panel privado.</p><div class="portfolio-actions"><a class="button" href="/admin">Abrir panel privado <span aria-hidden="true">↗</span></a><a class="repo-link" href="https://github.com/luiangelsb26/de-aqui-pa-alla-fullstack" target="_blank" rel="noopener noreferrer">Ver código en GitHub <span aria-hidden="true">↗</span></a></div></div>
-    <div class="portfolio-stack">
-      <article><span>01 · FRONTEND</span><h3>Angular + TypeScript</h3><p>Interfaz adaptable, formulario guiado, validaciones y experiencia móvil.</p></article>
-      <article><span>02 · BACKEND</span><h3>Cloudflare Pages Functions</h3><p>API para registrar pedidos, proteger el panel y actualizar estados.</p></article>
-      <article><span>03 · DATOS</span><h3>Cloudflare D1 + SQL</h3><p>Almacenamiento de solicitudes con estados, consultas y marcas de tiempo.</p></article>
-      <article><span>04 · SEGURIDAD</span><h3>Sesión privada firmada</h3><p>Acceso de administración con clave guardada como secreto en Cloudflare.</p></article>
-    </div>
-  </section>
-
-  <section class="share-section shell" id="compartir"><div class="share-copy"><span class="eyebrow">Ayúdame a correr la voz</span><h2>Un mandado menos.<br>Una vuelta ahorrada.</h2><p>Comparte la publicidad con alguien que necesite una compra o entrega cerca.</p><a class="button" href="https://de-aqui-pa-alla.pages.dev/publicidad-de-aqui-pa-alla.png" target="_blank" rel="noopener noreferrer">Ver publicidad <span aria-hidden="true">↗</span></a><a class="share-link" href="https://wa.me/?text=Te%20comparto%20este%20servicio%20de%20repartos%20locales%20en%20bicicleta%3A%20https%3A%2F%2Fde-aqui-pa-alla.pages.dev%2F" target="_blank" rel="noopener noreferrer">Compartir página por WhatsApp ↗</a></div><a class="share-image" href="https://de-aqui-pa-alla.pages.dev/publicidad-de-aqui-pa-alla.png" target="_blank" rel="noopener noreferrer"><img src="https://de-aqui-pa-alla.pages.dev/publicidad-de-aqui-pa-alla.png" alt="Publicidad de De aquí pa’ allá: entregas locales en bicicleta, WhatsApp 906 217 754"></a></section>
+  <section class="share-section shell" id="compartir"><div class="share-copy"><span class="eyebrow">Ayúdame a correr la voz</span><h2>Un mandado menos.<br>Una vuelta ahorrada.</h2><p>Comparte la publicidad con alguien que necesite una compra o entrega cerca.</p><a class="button" href="https://de-aqui-pa-alla.pages.dev/publicidad-de-aqui-pa-alla.png" target="_blank" rel="noopener noreferrer">Ver publicidad <span aria-hidden="true">↗</span></a></div><a class="share-image" href="https://de-aqui-pa-alla.pages.dev/publicidad-de-aqui-pa-alla.png" target="_blank" rel="noopener noreferrer"><img src="https://de-aqui-pa-alla.pages.dev/publicidad-de-aqui-pa-alla.png" alt="Publicidad de De aquí pa’ allá: entregas locales en bicicleta, WhatsApp 906 217 754"></a></section>
 </main>
 
 <footer class="site-footer"><div class="shell footer-row"><div><a class="brand footer-brand" href="#inicio"><span class="brand-mark">↗</span><span>De aquí pa’ allá</span></a><p>Tu pedido, con atención de persona a persona.</p></div><nav aria-label="Enlaces al pie"><a href="#servicio">El servicio</a><a href="#como">Cómo funciona</a><a href="#cotizar">Cotizar</a></nav><span class="copyright">© {{ year }} De aquí pa’ allá</span></div></footer>
 <a class="floating-contact" href="https://wa.me/51906217754?text=Hola%2C%20quiero%20cotizar%20un%20reparto%20en%20bicicleta." target="_blank" rel="noopener noreferrer" aria-label="Abrir WhatsApp para cotizar un reparto">WhatsApp <span aria-hidden="true">↗</span></a>
+@if (showBackToTop) { <button class="back-to-top" type="button" (click)="scrollToTop()" aria-label="Volver al inicio" title="Volver al inicio">↑</button> }
 }
 

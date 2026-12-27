@@ -3,6 +3,8 @@
 Sitio de pedidos y entregas locales en bicicleta. El proyecto combina una interfaz Angular, una API serverless en Cloudflare Pages Functions y una base de datos D1.
 
 **Demo:** https://de-aqui-pa-alla.pages.dev  
+**Repositorio:** https://github.com/luiangelsb26/de-aqui-pa-alla-fullstack  
+**Caso de portafolio:** [PORTAFOLIO.md](PORTAFOLIO.md)  
 **Panel privado:** https://de-aqui-pa-alla.pages.dev/admin
 
 ## Funcionalidades
@@ -13,15 +15,16 @@ Sitio de pedidos y entregas locales en bicicleta. El proyecto combina una interf
 - Panel `/admin` con acceso por contraseña, sesión firmada en cookie `HttpOnly`, filtro, detalle de Maps y actualización de estado.
 - Estados de operación: recibido, cotizado, aprobado, en camino, entregado y cancelado.
 - Consultas preparadas en D1, validación de entrada, protección de mutaciones por origen y rechazo de acceso al panel sin sesión.
-- Diseño adaptable, página del caso de portafolio y preguntas frecuentes.
+- Diseño adaptable a celular y escritorio, preguntas frecuentes y botón flotante para volver al inicio al desplazarse.
+- Promoción de lanzamiento, publicidad descargable/visualizable y contacto directo por WhatsApp.
 
 ## Tecnologías y arquitectura
 
 | Capa | Tecnología | Responsabilidad |
 | --- | --- | --- |
-| Frontend | Angular standalone + TypeScript | Sitio, formulario, validaciones y panel |
+| Frontend | Angular standalone + TypeScript | Sitio comercial, formulario guiado, validaciones, navegación y panel |
 | Backend | Cloudflare Pages Functions | API HTTP y sesiones de administración |
-| Persistencia | Cloudflare D1 (SQLite) | Pedidos, rutas, contacto, estado y fechas |
+| Persistencia | Cloudflare D1 (SQLite) | Pedidos, datos de contacto, enlaces de Maps, estado y fechas |
 | Publicación | Cloudflare Pages + Wrangler | Assets estáticos, Functions, bindings y despliegue |
 
 ```text
@@ -91,7 +94,7 @@ El despliegue de Pages Functions requiere Wrangler; la carga manual de archivos 
    npm run deploy
    ```
 
-Configura los secretos antes del primer despliegue con Functions. Nunca agregues contraseñas, sesiones ni archivos `.dev.vars` al repositorio.
+Configura ambos secretos en el entorno de producción antes de usar el panel. Nunca agregues contraseñas, sesiones ni archivos `.dev.vars` al repositorio. En PowerShell de Windows, usa `npx.cmd` si la política local bloquea el shim `npx.ps1`.
 
 ## Datos y privacidad
 
@@ -106,11 +109,11 @@ functions/api/               API pública y endpoints privados
 migrations/                  Esquema versionado de D1
 src/app/                     Componentes Angular
 public/                      Rutas SPA, favicon y assets propios
-Poster:                    URL pública del despliegue
+publicidad-de-aqui-pa-alla.png  Publicidad del servicio
 wrangler.toml                Proyecto Pages, binding D1 y migraciones
 ```
 
 ## Licencia
 
-Uso personal y demostrativo. Ajusta este archivo cuando añadas una licencia o publiques el repositorio en GitHub.
+Proyecto demostrativo de portafolio. El contenido de marca y la publicidad corresponden al servicio “De aquí pa’ allá”.
 
